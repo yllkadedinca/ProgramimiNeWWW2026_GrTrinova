@@ -98,6 +98,123 @@ if (searchInput && categorySelect && resetButton && noResultsMessage) {
    B. INTERACTIVE REGISTRATION FORM (register.html)
    ========================================================== */
 
+const registerForm = document.getElementById("register-form");
+const nameInput = document.getElementById("full-name");
+const emailInput = document.getElementById("email");
+const courseSelect = document.getElementById("course");
+const levelSelect = document.getElementById("level");
+const messageInput = document.getElementById("message");
+const confirmationBox = document.getElementById("confirmation");
+
+// Shows an error message under a field and marks the field as invalid.
+function showError(field, message) {
+  const errorElement = document.getElementById(field.id + "-error");   // e.g. "email-error"
+  errorElement.textContent = message;
+  field.classList.add("invalid");
+  field.setAttribute("aria-invalid", "true");
+}
+
+// Removes all old error messages and invalid marks from the form.
+function clearErrors() {
+  const fields = [nameInput, emailInput, courseSelect, levelSelect];
+
+  fields.forEach(function (field) {
+    document.getElementById(field.id + "-error").textContent = "";
+    field.classList.remove("invalid");
+    field.removeAttribute("aria-invalid");
+  });
+}
+
+// Checks every field and returns true only if all of them are valid.
+function validateForm() {
+  let isValid = true;
+
+  // Extra check beyond HTML: the name must have at least MIN_NAME_LENGTH characters after trim()
+  if (nameInput.value.trim().length < MIN_NAME_LENGTH) {
+    showError(nameInput, NAME_ERROR_MESSAGE);
+    isValid = false;
+  }
+
+  // Extra check beyond HTML: the email must match EMAIL_PATTERN (HTML alone accepts "a@b")
+  if (!EMAIL_PATTERN.test(emailInput.value.trim())) {
+    showError(emailInput, EMAIL_ERROR_MESSAGE);
+    isValid = false;
+  }
+
+  // A course must be selected (the placeholder option has value "")
+  if (courseSelect.value === "") {
+    showError(courseSelect, COURSE_ERROR_MESSAGE);
+    isValid = false;
+  }
+
+  if (levelSelect.value === "") {
+    showError(levelSelect, LEVEL_ERROR_MESSAGE);
+    isValid = false;
+  }
+
+  return isValid;
+}
+
+// Adds one "Label: value" line to the summary list.
+function addSummaryItem(list, label, value) {
+  const item = document.createElement("li");
+  const labelElement = document.createElement("strong");
+  labelElement.textContent = label + ": ";
+
+  item.appendChild(labelElement);
+  item.appendChild(document.createTextNode(value));   // user text is added as plain text, never as HTML
+  list.appendChild(item);
+}
+
+// Builds and shows the summary of the entered data, with the demo notice.
+function showConfirmation() {
+  confirmationBox.textContent = "";   // remove the previous summary
+
+  const title = document.createElement("h3");
+  title.textContent = "Registration Summary (Demo)";
+
+  const list = document.createElement("ul");
+  list.className = "summary-list";
+  addSummaryItem(list, "Name", nameInput.value.trim());
+  addSummaryItem(list, "Email", emailInput.value.trim());
+  addSummaryItem(list, "Course", courseSelect.value);
+  addSummaryItem(list, "Experience level", levelSelect.value);
+
+  // The message is optional: show it only if the user wrote something
+  const message = messageInput.value.trim();
+  if (message !== "") {
+    addSummaryItem(list, "Message", message);
+  }
+
+  const notice = document.createElement("p");
+  notice.className = "demo-notice";
+  notice.textContent = DEMO_NOTICE_MESSAGE;
+
+  confirmationBox.appendChild(title);
+  confirmationBox.appendChild(list);
+  confirmationBox.appendChild(notice);
+  confirmationBox.classList.remove("hidden");
+  confirmationBox.focus();   // move focus (and the screen) to the summary
+}
+
+// Runs when the form is submitted: stops the real sending, validates and shows the summary.
+function handleRegisterSubmit(event) {
+  event.preventDefault();   // the page does not reload and nothing is sent
+
+  clearErrors();
+  confirmationBox.classList.add("hidden");
+
+  if (validateForm()) {
+    showConfirmation();     // read the values first...
+    registerForm.reset();   // ...then empty the form
+  }
+}
+
+// Connect feature B only if the form exists on this page.
+if (registerForm && nameInput && emailInput && courseSelect && levelSelect && messageInput && confirmationBox) {
+  registerForm.addEventListener("submit", handleRegisterSubmit);
+}
+
 
 /* ==========================================================
    C. COURSE FAVORITES – IN MEMORY ONLY (courses.html)

@@ -17,6 +17,10 @@
   --color-bg-light: #f3f4f6;       /* light gray section background */
   --color-border: #d1d5db;         /* borders of cards and inputs */
   --color-focus: #c2410c;          /* keyboard focus outline (orange) */
+  --color-error: #b91c1c;          /* error messages and invalid fields (red) */
+  --color-error-bg: #fef2f2;
+  --color-success: #166534;        /* confirmation box (green) */
+  --color-success-bg: #f0fdf4;
   --color-white: #ffffff;
 
   /* Fonts (system fonts only, so the site works offline) */
@@ -505,6 +509,99 @@ textarea:focus-visible {
 .btn-small {
   padding: 0.4rem 0.9rem;
   font-size: 0.9rem;
+}
+
+/* ===== Form ===== */
+.register-form {
+  display: flex;
+  flex-direction: column;          /* one field below the other */
+  gap: 1.25rem;
+  max-width: 640px;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;          /* label, field, error message */
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-weight: 600;
+}
+
+.required-mark {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--color-text-muted);
+  border-radius: 8px;
+  background-color: var(--color-white);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  resize: vertical;                /* user can only make it taller */
+}
+
+.form-submit {
+  align-self: flex-start;          /* button is not stretched to full width */
+}
+
+/* Error text under a field (empty until JavaScript fills it) */
+.error-message {
+  margin: 0;
+  color: var(--color-error);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Field with invalid data (class added by JavaScript) */
+.form-group .invalid {
+  border: 2px solid var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+/* Confirmation / summary box after a valid submit */
+.confirmation {
+  max-width: 640px;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 2px solid var(--color-success);
+  border-left-width: 6px;
+  border-radius: var(--radius);
+  background-color: var(--color-success-bg);
+}
+
+.confirmation h3 {
+  color: var(--color-success);
+}
+
+.summary-list {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.summary-list li {
+  overflow-wrap: anywhere;         /* long emails or messages break instead of overflowing */
+}
+
+.demo-notice {
+  margin: 0;
+  font-weight: 600;
 }
 
 /* ===== Footer ===== */
