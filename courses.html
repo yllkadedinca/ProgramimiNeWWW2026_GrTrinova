@@ -33,6 +33,165 @@
       </div>
     </section>
 
+    <!-- Course catalog: search, category filter and six course cards -->
+    <section class="section">
+      <div class="container">
+        <h2>All Courses</h2>
+
+        <!-- Search and filter controls (feature A) -->
+        <div class="controls">
+          <div class="control-group">
+            <label for="search-input">Search by title</label>
+            <input type="search" id="search-input" name="search" placeholder="e.g. Python">
+          </div>
+          <div class="control-group">
+            <label for="category-select">Category</label>
+            <select id="category-select" name="category">
+              <option value="all">All categories</option>
+              <option value="web-development">Web Development</option>
+              <option value="programming">Programming</option>
+              <option value="design">Design</option>
+              <option value="marketing">Marketing</option>
+              <option value="data-science">Data Science</option>
+            </select>
+          </div>
+          <button type="button" id="reset-button" class="btn btn-secondary">Reset Filters</button>
+        </div>
+
+        <!-- Shown by JavaScript only when no card matches -->
+        <p id="no-results" class="empty-message hidden" aria-live="polite"></p>
+
+        <div class="card-grid">
+
+          <article class="card course-card" data-category="web-development">
+            <img src="images/course-web.svg" alt="Browser window with code brackets and HTML, CSS and JS labels" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Web Development</span>
+              <h3 class="course-title">Web Development with HTML, CSS &amp; JavaScript</h3>
+              <p class="course-instructor">Instructor: Arta Berisha</p>
+              <p class="card-text">Build responsive websites from scratch and learn how HTML, CSS and JavaScript work together.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 8 weeks</li>
+                <li><span class="meta-label">Level:</span> Beginner</li>
+                <li><span class="meta-label">Price:</span> €49 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card" data-category="programming">
+            <img src="images/course-python.svg" alt="Terminal window running a short Python program" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Programming</span>
+              <h3 class="course-title">Python Programming for Beginners</h3>
+              <p class="course-instructor">Instructor: Dren Hoxha</p>
+              <p class="card-text">Learn variables, loops, functions and lists by writing small, practical Python programs.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 6 weeks</li>
+                <li><span class="meta-label">Level:</span> Beginner</li>
+                <li><span class="meta-label">Price:</span> €39 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card" data-category="design">
+            <img src="images/course-design.svg" alt="Design artboard with colorful shapes, color swatches and a cursor" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Design</span>
+              <h3 class="course-title">UI/UX Design Fundamentals</h3>
+              <p class="course-instructor">Instructor: Lira Gashi</p>
+              <p class="card-text">Learn layout, color, typography and usability testing to design clear, user-friendly interfaces.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 5 weeks</li>
+                <li><span class="meta-label">Level:</span> Beginner</li>
+                <li><span class="meta-label">Price:</span> €45 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card" data-category="marketing">
+            <img src="images/course-marketing.svg" alt="Megaphone next to a rising bar chart" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Marketing</span>
+              <h3 class="course-title">Digital Marketing Essentials</h3>
+              <p class="course-instructor">Instructor: Besart Morina</p>
+              <p class="card-text">Plan social media campaigns, understand the basics of SEO and measure results with simple metrics.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 4 weeks</li>
+                <li><span class="meta-label">Level:</span> Beginner</li>
+                <li><span class="meta-label">Price:</span> €35 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card" data-category="data-science">
+            <img src="images/course-excel.svg" alt="Spreadsheet table next to a pie chart" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Data Science</span>
+              <h3 class="course-title">Data Analysis with Excel</h3>
+              <p class="course-instructor">Instructor: Nora Kelmendi</p>
+              <p class="card-text">Clean data, use formulas and pivot tables, and present your results with clear charts.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 6 weeks</li>
+                <li><span class="meta-label">Level:</span> Intermediate</li>
+                <li><span class="meta-label">Price:</span> €42 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card" data-category="programming">
+            <img src="images/course-javascript.svg" alt="Curly braces and connected nodes representing advanced JavaScript code" width="400" height="225">
+            <div class="card-body">
+              <span class="card-category">Programming</span>
+              <h3 class="course-title">JavaScript Advanced Concepts</h3>
+              <p class="course-instructor">Instructor: Erion Shala</p>
+              <p class="card-text">Understand closures, the event loop, promises and async/await to write modern, reliable code.</p>
+              <ul class="course-meta">
+                <li><span class="meta-label">Duration:</span> 7 weeks</li>
+                <li><span class="meta-label">Level:</span> Advanced</li>
+                <li><span class="meta-label">Price:</span> €59 (demo price)</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary favorite-button" aria-pressed="false">Add to Favorites</button>
+                <a href="register.html" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- My Favorites (feature C) -->
+    <section class="section section-light">
+      <div class="container">
+        <h2>My Favorites</h2>
+        <p class="favorites-counter" aria-live="polite" aria-atomic="true">Saved courses: <span id="favorites-count" class="badge">0</span></p>
+        <!-- Text is filled in by JavaScript from EMPTY_FAVORITES_MESSAGE -->
+        <p id="favorites-empty" class="empty-message"></p>
+        <ul id="favorites-list" class="favorites-list"></ul>
+      </div>
+    </section>
+
   </main>
 
   <!-- Shared footer (same on every page) -->
