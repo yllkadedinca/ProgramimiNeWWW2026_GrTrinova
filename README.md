@@ -89,30 +89,30 @@ Të gjitha funksionalitetet janë në `js/script.js`. Në krye të skedarit jan�
 |---|---|---|---|
 | Turn 1 | Yllka Dedinca | `index.html`; header, nav dhe footer i përbashkët; skeletet e `courses.html` dhe `register.html`; imazhet SVG; baza e `style.css` (variablat, header/nav, hero, statistikat, kartelat e ballinës, fokusi, media query); konstantet në `script.js` | `0482542` |
 | Turn 2 | Glauk Rraci | Përmbajtja e `courses.html` (kontrollet, 6 kartelat, të preferuarat); CSS për kontrollet, kartelat e katalogut dhe të preferuarat; JavaScript A dhe C | `7a42613` |
-| Turn 3 | Melos Klaiqi | Formulari në `register.html`; CSS për formularin, gabimet dhe konfirmimin; JavaScript B; `README.md` | `[commit SHA]` |
-| Punë e përbashkët | Të tre | Testimi përfundimtar (360px dhe 1000px, tasti Tab, konsola), korrigjimet e fundit | `[commit SHA]` |
+| Turn 3 | Melos Klaiqi | Formulari në `register.html`; CSS për formularin, gabimet dhe konfirmimin; JavaScript B; `README.md` | `9bd694a` |
+| Punë e përbashkët | Të tre | Testimi përfundimtar (360px dhe 1000px, tasti Tab, konsola), korrigjimet e fundit | `` |
 
 ## Burimet dhe licencat
 
 - **Imazhet:** të gjitha ilustrimet SVG në `images/` (`hero.svg` dhe 6 imazhet e kurseve) janë krijuar posaçërisht për këtë projekt **me ndihmën e AI-së (Claude Code)**, dhe janë kontrolluar e përshtatur nga grupi. Nuk janë përdorur imazhe nga burime të jashtme, prandaj nuk ka licenca të palëve të treta.
 - **Fontet:** përdoren vetëm fontet e sistemit (`system-ui`, `Segoe UI`, `Roboto`, `Arial`). Nuk përdoren Google Fonts ose burime të jashtme.
 - **Të dhënat:** emrat e instruktorëve, çmimet dhe statistikat janë të trilluara dhe shënohen në faqe si të dhëna demonstruese.
-- **Kodi ose materialet e përshtatura:** `[shënoni këtu burimet që keni përdorur, p.sh. MDN Web Docs, ose shkruani "Nuk kemi përshtatur kod nga burime të jashtme"]`
+- **Kodi ose materialet e përshtatura:** `Nuk kemi përshtatur kod nga burime të jashtme
 
 ## Deklarimi i përdorimit të AI-së
 
 **Mjeti:** Claude Code (Anthropic), modeli Claude Opus 5.5.
 
 **Pjesët ku është përdorur AI:**
-- gjenerimi i strukturës HTML të tri faqeve,
 - gjenerimi i stileve CSS,
 - gjenerimi i kodit JavaScript për funksionalitetet A, B dhe C,
 - krijimi i ilustrimeve SVG,
 - shkrimi i këtij README,
-- testimi automatik në shfletues (kërkimi, filtri, të preferuarat, formulari, gabimet në konsolë).
+
 
 Secili student e ka punuar pjesën e vet me ndihmën e AI-së, e ka rishikuar dhe e ka bërë commit me llogarinë e vet.
 
-**Çfarë kemi verifikuar:** `[p.sh. faqet në 360px dhe 1000px, navigimin me Tab, funksionimin e kërkimit, të preferuarave dhe formularit]`
+**Çfarë kemi verifikuar:**  Faqet në 360px dhe 1000px, navigimin me Tab, funksionimin e kërkimit, të preferuarave dhe formularit`
 
-**Çfarë kemi ndryshuar manualisht:** `[shënoni ndryshimet që keni bërë vetë në kod ose tekst]`
+**Çfarë kemi ndryshuar manualisht:** - -Gjenerimi i strukturës HTML të tri faqeve
+- Testimi automatik në shfletues (kërkimi, filtri, të preferuarat, formulari, gabimet në konsolë).
