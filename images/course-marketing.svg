@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <title>Megaphone next to a rising bar chart</title>
+  <rect width="400" height="225" fill="#fef3c7"/>
+  <!-- megaphone -->
+  <rect x="52" y="98" width="20" height="28" rx="4" fill="#172554"/>
+  <polygon points="72,98 142,66 142,158 72,126" fill="#1e3a8a"/>
+  <rect x="84" y="126" width="16" height="36" rx="4" fill="#172554"/>
+  <!-- sound waves -->
+  <path d="M156 92 Q168 112 156 132" fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <path d="M172 80 Q192 112 172 144" fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <!-- bar chart -->
+  <line x1="214" y1="182" x2="360" y2="182" stroke="#172554" stroke-width="3"/>
+  <rect x="222" y="134" width="24" height="48" rx="3" fill="#2563eb"/>
+  <rect x="256" y="114" width="24" height="68" rx="3" fill="#2563eb"/>
+  <rect x="290" y="90" width="24" height="92" rx="3" fill="#1e3a8a"/>
+  <rect x="324" y="64" width="24" height="118" rx="3" fill="#1e3a8a"/>
+  <!-- rising arrow -->
+  <polyline points="220,118 262,96 296,72 336,44" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="346,38 326,40 338,56" fill="#16a34a"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <title>Terminal window running a short Python program</title>
+  <rect width="400" height="225" fill="#dbeafe"/>
+  <!-- terminal window -->
+  <rect x="50" y="32" width="300" height="160" rx="10" fill="#0f172a"/>
+  <circle cx="70" cy="50" r="5" fill="#ef4444"/>
+  <circle cx="86" cy="50" r="5" fill="#f59e0b"/>
+  <circle cx="102" cy="50" r="5" fill="#22c55e"/>
+  <!-- code lines -->
+  <text x="70" y="96" font-family="monospace" font-size="15" fill="#a7f3d0">&gt;&gt;&gt; name = "Trinova"</text>
+  <text x="70" y="124" font-family="monospace" font-size="15" fill="#a7f3d0">&gt;&gt;&gt; print("Hi, " + name)</text>
+  <text x="70" y="152" font-family="monospace" font-size="15" fill="#fde68a">Hi, Trinova</text>
+  <rect x="70" y="164" width="10" height="16" fill="#a7f3d0"/>
+</svg>

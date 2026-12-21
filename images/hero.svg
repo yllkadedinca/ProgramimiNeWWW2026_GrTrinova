@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <title>Laptop with an online video lesson, books and a graduation cap</title>
+  <!-- background -->
+  <rect width="480" height="360" rx="24" fill="#ffffff"/>
+  <circle cx="380" cy="85" r="58" fill="#c7d2fe"/>
+  <circle cx="70" cy="300" r="42" fill="#c7d2fe"/>
+  <!-- chat bubble with check mark -->
+  <rect x="40" y="60" width="130" height="60" rx="14" fill="#e0e7ff"/>
+  <circle cx="72" cy="90" r="16" fill="#16a34a"/>
+  <path d="M64 90 L70 96 L81 84" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="98" y="80" width="56" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="98" y="94" width="38" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- graduation cap -->
+  <polygon points="380,55 432,78 380,101 328,78" fill="#172554"/>
+  <path d="M352 88 V110 Q380 126 408 110 V88 L380 101 Z" fill="#1e3a8a"/>
+  <line x1="432" y1="78" x2="432" y2="112" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="432" cy="116" r="5" fill="#f59e0b"/>
+  <!-- desk -->
+  <rect x="30" y="272" width="420" height="14" rx="7" fill="#1e3a8a"/>
+  <!-- laptop screen -->
+  <rect x="140" y="112" width="220" height="146" rx="10" fill="#172554"/>
+  <rect x="152" y="124" width="196" height="122" rx="4" fill="#ffffff"/>
+  <!-- video player on screen -->
+  <rect x="164" y="136" width="110" height="64" rx="4" fill="#bfdbfe"/>
+  <polygon points="210,152 210,184 236,168" fill="#1e3a8a"/>
+  <rect x="284" y="138" width="52" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="284" y="154" width="40" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="284" y="170" width="48" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- progress bar -->
+  <rect x="164" y="212" width="172" height="8" rx="4" fill="#e5e7eb"/>
+  <rect x="164" y="212" width="110" height="8" rx="4" fill="#16a34a"/>
+  <rect x="164" y="228" width="90" height="8" rx="4" fill="#cbd5e1"/>
+  <!-- laptop base -->
+  <path d="M120 258 H380 L396 272 H104 Z" fill="#94a3b8"/>
+  <!-- stack of books -->
+  <rect x="44" y="252" width="70" height="20" rx="3" fill="#1e3a8a"/>
+  <rect x="50" y="236" width="60" height="16" rx="3" fill="#f59e0b"/>
+  <rect x="46" y="220" width="64" height="16" rx="3" fill="#2563eb"/>
+  <!-- coffee cup -->
+  <rect x="408" y="240" width="28" height="32" rx="5" fill="#ffffff" stroke="#1e3a8a" stroke-width="3"/>
+  <path d="M436 248 Q448 256 436 264" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+</svg>

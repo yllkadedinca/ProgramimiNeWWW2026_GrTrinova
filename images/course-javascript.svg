@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <title>Curly braces and connected nodes representing advanced JavaScript code</title>
+  <rect width="400" height="225" fill="#172554"/>
+  <!-- curly braces -->
+  <text x="125" y="135" font-family="monospace" font-size="84" font-weight="700" fill="#fbbf24" text-anchor="middle">{ }</text>
+  <!-- connected nodes (code flow) -->
+  <line x1="262" y1="62" x2="322" y2="102" stroke="#93c5fd" stroke-width="4"/>
+  <line x1="322" y1="102" x2="266" y2="146" stroke="#93c5fd" stroke-width="4"/>
+  <line x1="266" y1="146" x2="334" y2="168" stroke="#93c5fd" stroke-width="4"/>
+  <circle cx="262" cy="62" r="13" fill="#fbbf24"/>
+  <circle cx="322" cy="102" r="13" fill="#60a5fa"/>
+  <circle cx="266" cy="146" r="13" fill="#60a5fa"/>
+  <circle cx="334" cy="168" r="13" fill="#fbbf24"/>
+  <!-- label -->
+  <text x="125" y="186" font-family="monospace" font-size="17" fill="#e0e7ff" text-anchor="middle">async () =&gt; {}</text>
+</svg>
